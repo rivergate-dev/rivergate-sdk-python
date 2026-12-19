@@ -1,0 +1,6 @@
+{
+  "packageName": "rivergate_sdk",
+  "projectName": "rivergate-sdk",
+  "packageVersion": "0.1.0",
+  "library": "urllib3"
+}

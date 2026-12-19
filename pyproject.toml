@@ -1,0 +1,23 @@
+[project]
+name = "rivergate-sdk"
+version = "0.1.0"
+description = "Typed Python SDK for Rivergate ANUBIS, HORUS, and OSIRIS APIs"
+license = {text = "Apache-2.0"}
+authors = [{name = "Rivergate SDK Maintainers"}]
+readme = "README.md"
+keywords = ["rivergate", "secrets", "kms", "pki", "openapi"]
+requires-python = ">=3.11"
+dependencies = [
+  "urllib3 >= 2.7.0, < 3.0.0",
+  "python-dateutil >= 2.8.2",
+  "pydantic >= 2.11",
+  "typing-extensions >= 4.7.1",
+]
+
+[project.urls]
+Repository = "https://github.com/rivergate-dev/rivergate-sdk-python"
+Issues = "https://github.com/rivergate-dev/rivergate-sdk-python/issues"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
